@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login - Agentic AI</title>
+  <link rel="stylesheet" href="../login.css" />
+</head>
+<body>
+  <div class="bg"></div>
+  <main class="login-card" role="main">
+    <h1>Agentic AI</h1>
+    <p class="lead">Sign in or create an account to save settings.</p>
+
+    <form id="authForm" autocomplete="off">
+      <div class="field"><label>Username<input id="username" name="username" required /></label></div>
+      <div class="field"><label>Password<input id="password" name="password" type="password" required /></label></div>
+      <div class="actions">
+        <button id="submitBtn" type="submit">Sign in</button>
+        <button id="toggleBtn" type="button" class="muted">Create account</button>
+      </div>
+      <div id="msg" role="status" aria-live="polite"></div>
+    </form>
+  </main>
+
+  <script src="../login.js"></script>
+</body>
+</html>

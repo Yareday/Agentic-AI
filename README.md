@@ -26,3 +26,18 @@ Notes:
 
 - Expression validator allows digits, parentheses, `+ - * /` and `.`. Percent (`%`) is interpreted as division by 100 (e.g. `50%` => `0.5`).
 - The implementation uses a minimal safe evaluation approach. Avoid pasting untrusted expressions into the input if you modify the code.
+
+Backend & Login
+- A simple Node.js + Express backend is included to handle user registration and login with a SQLite database.
+- Start the server and open the login page:
+
+```powershell
+cd "c:\Agentic AI"
+npm install
+npm start
+# then open http://localhost:3000/public/login.html in your browser
+```
+
+Security notes:
+- Passwords are hashed with `bcryptjs` before storage.
+- The server uses cookie sessions (`express-session`) — for production replace the session secret with a secure value and consider HTTPS + secure cookie settings.
